@@ -1,0 +1,16 @@
+# Binary
+codeforces-mcp
+codeforces-mcp.exe
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
